@@ -1,4 +1,4 @@
-# Cenario 03 - Empresa de Servicos Tecnicos
+# Cenario 02 - Empresa de Servicos Tecnicos
 
 Sistema em C# com Windows Forms e SQL Server LocalDB para controle de servicos tecnicos.
 
